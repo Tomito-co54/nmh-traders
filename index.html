@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NMH Traders | Expert Advisors para MetaTrader</title>
+  <meta name="description" content="Expert Advisors profesionales para MetaTrader por NMH Traders. Trading automatizado con estrategias backtested y gestión de riesgo integrada.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="NMH Traders | Expert Advisors para MetaTrader">
+  <meta property="og:description" content="Expert Advisors profesionales para MetaTrader por NMH Traders. Trading automatizado con estrategias backtested.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Gumroad Overlay -->
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo" data-i18n="brand.name">NMH Traders</a>
+
+      <nav class="navbar__nav" id="navMenu">
+        <a href="#products" class="navbar__link" data-i18n="nav.products">Productos</a>
+        <a href="#features" class="navbar__link" data-i18n="nav.features">Características</a>
+        <a href="#how-it-works" class="navbar__link" data-i18n="nav.howItWorks">Cómo Funciona</a>
+        <a href="#faq" class="navbar__link" data-i18n="nav.faq">Preguntas Frecuentes</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma">
+          <button class="lang-toggle__btn lang-toggle__btn--active" data-lang="es">ES</button>
+          <button class="lang-toggle__btn" data-lang="en">EN</button>
+        </div>
+        <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="container hero__content">
+      <h1 class="hero__title" data-i18n="hero.title">Trading Automatizado.<br>Resultados Reales.</h1>
+      <p class="hero__subtitle" data-i18n="hero.subtitle">Expert Advisors profesionales para MetaTrader. Estrategias probadas, ejecución automatizada las 24 horas, los 5 días de la semana.</p>
+      <a href="#products" class="btn btn--primary hero__cta" data-i18n="hero.cta">Ver Productos</a>
+
+      <div class="hero__badges">
+        <span class="badge" data-i18n="hero.badge1">Compatible MT4 & MT5</span>
+        <span class="badge" data-i18n="hero.badge2">Operación 24/5</span>
+        <span class="badge" data-i18n="hero.badge3">Estrategias Backtested</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUCTS ========== -->
+  <section class="section products" id="products">
+    <div class="container">
+      <h2 class="section__title" data-i18n="products.title">Nuestros Expert Advisors</h2>
+      <p class="section__subtitle" data-i18n="products.subtitle">Algoritmos diseñados para operar con disciplina y consistencia.</p>
+
+      <div class="products__grid">
+
+        <!-- PRODUCT CARD 1 -->
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__image product-card__image--chart1"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__name" data-i18n="products.ea1.name">EA GESTIÓN</h3>
+            <p class="product-card__desc" data-i18n="products.ea1.desc">Calculadora de compañía para tu operativa en MT5. Presentá tu operación previamente en el gráfico, recibiendo información automática de la posición (Riesgo, PNL, Ratio y Lotaje), y ejecutando automáticamente bajo los parámetros asignados, con Break Even automático y Ratio dinámico.</p>
+            <div class="product-card__stats">
+              <span class="stat" data-i18n="products.ea1.stat1">Riesgo automático</span>
+              <span class="stat" data-i18n="products.ea1.stat2">Break Even dinámico</span>
+              <span class="stat" data-i18n="products.ea1.stat3">MT5</span>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">$49 <small>USD</small></span>
+              <div class="product-card__buttons">
+                <a href="https://YOURSTORE.gumroad.com/l/ea-gestion" class="gumroad-button btn btn--primary" data-i18n="products.buyBtn">Comprar Ahora</a>
+                <a href="#crypto-pay" class="btn btn--crypto" data-product="ea-gestion" data-i18n="products.cryptoBtn">Pagar con USDT</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCT CARD 2 -->
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__image product-card__image--chart2"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__name" data-i18n="products.ea2.name">EA NEUTRALIZACIÓN</h3>
+            <p class="product-card__desc" data-i18n="products.ea2.desc">Si tu operativa incluye la neutralización de liquidez de Máximos y Mínimos y el patrón de reversión (Pin Bar + Engulfing Pattern), este bot es tu mejor aliado. Asigná los niveles a neutralizar y el EA identifica la neutralización, espera la confirmación de precio y ejecuta automáticamente con riesgo seleccionado y Break Even dinámico.</p>
+            <div class="product-card__stats">
+              <span class="stat" data-i18n="products.ea2.stat1">Neutralización automática</span>
+              <span class="stat" data-i18n="products.ea2.stat2">Pin Bar + Engulfing</span>
+              <span class="stat" data-i18n="products.ea2.stat3">Break Even dinámico</span>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">$39 <small>USD</small></span>
+              <div class="product-card__buttons">
+                <a href="https://YOURSTORE.gumroad.com/l/ea-neutralizacion" class="gumroad-button btn btn--primary" data-i18n="products.buyBtn">Comprar Ahora</a>
+                <a href="#crypto-pay" class="btn btn--crypto" data-product="ea-neutralizacion" data-i18n="products.cryptoBtn">Pagar con USDT</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+  <section class="section section--alt features" id="features">
+    <div class="container">
+      <h2 class="section__title" data-i18n="features.title">¿Por Qué Elegirnos?</h2>
+      <p class="section__subtitle" data-i18n="features.subtitle">Herramientas profesionales diseñadas para traders serios.</p>
+
+      <div class="features__grid">
+
+        <div class="feature-item animate-on-scroll">
+          <div class="feature-item__icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="4" y="20" width="8" height="16" rx="2" fill="currentColor" opacity="0.5"/><rect x="16" y="12" width="8" height="24" rx="2" fill="currentColor" opacity="0.7"/><rect x="28" y="4" width="8" height="32" rx="2" fill="currentColor"/></svg>
+          </div>
+          <h3 data-i18n="features.f1.title">100% Automatizado</h3>
+          <p data-i18n="features.f1.desc">Configurá una vez y dejá que el EA opere por vos. Sin intervención manual necesaria.</p>
+        </div>
+
+        <div class="feature-item animate-on-scroll">
+          <div class="feature-item__icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M8 32L16 20L22 26L32 8" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="8" r="3" fill="currentColor"/></svg>
+          </div>
+          <h3 data-i18n="features.f2.title">Estrategias Backtested</h3>
+          <p data-i18n="features.f2.desc">Cada EA fue probado con años de datos históricos para validar su rendimiento.</p>
+        </div>
+
+        <div class="feature-item animate-on-scroll">
+          <div class="feature-item__icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M20 6L20 34M20 6L12 14M20 6L28 14" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/><rect x="8" y="28" width="24" height="6" rx="2" fill="currentColor"/></svg>
+          </div>
+          <h3 data-i18n="features.f3.title">Gestión de Riesgo</h3>
+          <p data-i18n="features.f3.desc">Stop loss, take profit y control de lotaje integrados. Protegé tu capital en todo momento.</p>
+        </div>
+
+        <div class="feature-item animate-on-scroll">
+          <div class="feature-item__icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="6" y="10" width="28" height="20" rx="3" stroke="currentColor" stroke-width="3" fill="none"/><path d="M6 16H34" stroke="currentColor" stroke-width="3"/><circle cx="12" cy="24" r="2" fill="currentColor"/></svg>
+          </div>
+          <h3 data-i18n="features.f4.title">MT4 & MT5 Compatible</h3>
+          <p data-i18n="features.f4.desc">Funciona con las plataformas de trading más populares del mundo.</p>
+        </div>
+
+        <div class="feature-item animate-on-scroll">
+          <div class="feature-item__icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M20 6C12.268 6 6 12.268 6 20s6.268 14 14 14 14-6.268 14-14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M34 6V16H24" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 data-i18n="features.f5.title">Actualizaciones de por Vida</h3>
+          <p data-i18n="features.f5.desc">Comprá una vez y recibí todas las mejoras futuras sin costo adicional.</p>
+        </div>
+
+        <div class="feature-item animate-on-scroll">
+          <div class="feature-item__icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M20 6C12.268 6 6 12.268 6 20c0 4.5 2.1 8.5 5.4 11L14 26h12l2.6 5C31.9 28.5 34 24.5 34 20c0-7.732-6.268-14-14-14z" stroke="currentColor" stroke-width="3" fill="none"/><circle cx="15" cy="18" r="2" fill="currentColor"/><circle cx="25" cy="18" r="2" fill="currentColor"/></svg>
+          </div>
+          <h3 data-i18n="features.f6.title">Soporte por Email</h3>
+          <p data-i18n="features.f6.desc">¿Tenés dudas? Nuestro equipo te ayuda con la instalación y configuración.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="section how-it-works" id="how-it-works">
+    <div class="container">
+      <h2 class="section__title" data-i18n="howItWorks.title">Cómo Funciona</h2>
+      <p class="section__subtitle" data-i18n="howItWorks.subtitle">Empezá a operar en 3 simples pasos.</p>
+
+      <div class="steps">
+        <div class="step animate-on-scroll">
+          <div class="step__number">1</div>
+          <h3 class="step__title" data-i18n="howItWorks.step1.title">Comprá y Descargá</h3>
+          <p class="step__desc" data-i18n="howItWorks.step1.desc">Elegí tu Expert Advisor, completá la compra y recibí el archivo instantáneamente.</p>
+        </div>
+        <div class="step animate-on-scroll">
+          <div class="step__number">2</div>
+          <h3 class="step__title" data-i18n="howItWorks.step2.title">Instalá en MetaTrader</h3>
+          <p class="step__desc" data-i18n="howItWorks.step2.desc">Copiá el archivo en la carpeta de Experts de tu MetaTrader. Incluimos guía paso a paso.</p>
+        </div>
+        <div class="step animate-on-scroll">
+          <div class="step__number">3</div>
+          <h3 class="step__title" data-i18n="howItWorks.step3.title">Activá y Operá</h3>
+          <p class="step__desc" data-i18n="howItWorks.step3.desc">Arrastrá el EA al gráfico, ajustá los parámetros y dejá que opere automáticamente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="section section--alt faq" id="faq">
+    <div class="container">
+      <h2 class="section__title" data-i18n="faq.title">Preguntas Frecuentes</h2>
+
+      <div class="faq__list">
+
+        <details class="faq__item animate-on-scroll">
+          <summary class="faq__question" data-i18n="faq.q1.q">¿Qué es un Expert Advisor?</summary>
+          <div class="faq__answer" data-i18n="faq.q1.a">Un Expert Advisor (EA) es un programa que se ejecuta en MetaTrader y opera automáticamente según una estrategia programada. No necesitás estar frente a la pantalla: el EA analiza el mercado, abre y cierra posiciones por vos.</div>
+        </details>
+
+        <details class="faq__item animate-on-scroll">
+          <summary class="faq__question" data-i18n="faq.q2.q">¿Qué broker puedo usar?</summary>
+          <div class="faq__answer" data-i18n="faq.q2.a">Cualquier broker que soporte MetaTrader 4 o MetaTrader 5. Recomendamos brokers con spreads bajos y buena ejecución. Consultanos si necesitás recomendaciones específicas.</div>
+        </details>
+
+        <details class="faq__item animate-on-scroll">
+          <summary class="faq__question" data-i18n="faq.q3.q">¿Necesito un VPS?</summary>
+          <div class="faq__answer" data-i18n="faq.q3.a">No es obligatorio, pero sí recomendable. Un VPS (Servidor Virtual Privado) mantiene tu MetaTrader corriendo 24/5 sin depender de tu computadora personal. Hay opciones desde $5/mes.</div>
+        </details>
+
+        <details class="faq__item animate-on-scroll">
+          <summary class="faq__question" data-i18n="faq.q4.q">¿Qué resultados puedo esperar?</summary>
+          <div class="faq__answer" data-i18n="faq.q4.a">Los resultados de backtesting se muestran en cada producto. Sin embargo, el rendimiento pasado no garantiza resultados futuros. El trading siempre implica riesgo y los resultados dependen de las condiciones del mercado.</div>
+        </details>
+
+        <details class="faq__item animate-on-scroll">
+          <summary class="faq__question" data-i18n="faq.q5.q">¿Tienen política de reembolso?</summary>
+          <div class="faq__answer" data-i18n="faq.q5.a">Dado que los Expert Advisors son productos digitales descargables, no ofrecemos reembolsos una vez entregado el archivo. Te recomendamos revisar toda la información del producto antes de comprar.</div>
+        </details>
+
+        <details class="faq__item animate-on-scroll">
+          <summary class="faq__question" data-i18n="faq.q6.q">¿Cómo instalo el EA?</summary>
+          <div class="faq__answer" data-i18n="faq.q6.a">Con tu compra recibirás una guía de instalación detallada. El proceso es simple: copiá el archivo .ex4 o .ex5 en la carpeta "Experts" de MetaTrader, reiniciá la plataforma y arrastrá el EA al gráfico.</div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CRYPTO PAYMENT MODAL ========== -->
+  <div class="modal-overlay" id="cryptoModal">
+    <div class="modal">
+      <button class="modal__close" id="closeCryptoModal" aria-label="Cerrar">&times;</button>
+      <h3 class="modal__title" data-i18n="crypto.title">Pagar con USDT</h3>
+      <p class="modal__product" id="cryptoProductName"></p>
+      <div class="modal__steps">
+        <div class="modal__step">
+          <span class="modal__step-num">1</span>
+          <p data-i18n="crypto.step1">Enviá el monto exacto en USDT (red TRC-20) a la siguiente dirección:</p>
+        </div>
+        <div class="modal__wallet">
+          <code id="walletAddress">TU-WALLET-USDT-TRC20-AQUI</code>
+          <button class="modal__copy" id="copyWallet" data-i18n="crypto.copy">Copiar</button>
+        </div>
+        <div class="modal__step">
+          <span class="modal__step-num">2</span>
+          <p data-i18n="crypto.step2">Enviá el comprobante (hash de transacción o screenshot) a:</p>
+        </div>
+        <a href="mailto:contacto@nmhtraders.com?subject=Pago%20USDT" class="modal__email">contacto@nmhtraders.com</a>
+        <div class="modal__step">
+          <span class="modal__step-num">3</span>
+          <p data-i18n="crypto.step3">Recibirás el EA en tu email dentro de las próximas 24 horas.</p>
+        </div>
+      </div>
+      <p class="modal__note" data-i18n="crypto.note">Usá red TRC-20 para comisiones más bajas. Si tenés dudas, escribinos antes de enviar.</p>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo" data-i18n="brand.name">NMH Traders</span>
+          <p class="footer__tagline" data-i18n="footer.tagline">Expert Advisors profesionales para MetaTrader.</p>
+        </div>
+
+        <div class="footer__links">
+          <h4 data-i18n="footer.linksTitle">Enlaces</h4>
+          <a href="#products" data-i18n="nav.products">Productos</a>
+          <a href="#features" data-i18n="nav.features">Características</a>
+          <a href="#how-it-works" data-i18n="nav.howItWorks">Cómo Funciona</a>
+          <a href="#faq" data-i18n="nav.faq">Preguntas Frecuentes</a>
+        </div>
+
+        <div class="footer__contact">
+          <h4 data-i18n="footer.contactTitle">Contacto</h4>
+          <a href="mailto:contacto@nmhtraders.com">contacto@nmhtraders.com</a>
+        </div>
+      </div>
+
+      <!-- RISK DISCLAIMER -->
+      <div class="footer__disclaimer">
+        <p data-i18n="footer.disclaimer">
+          <strong>Aviso de Riesgo:</strong> El trading en mercados financieros implica un riesgo significativo de pérdida. El rendimiento pasado no garantiza resultados futuros. Los Expert Advisors son herramientas que ejecutan estrategias programadas, pero no eliminan el riesgo inherente del trading. Operá únicamente con capital que puedas permitirte perder. Este sitio no constituye asesoramiento financiero.
+        </p>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 <span data-i18n="brand.name">NMH Traders</span>. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
