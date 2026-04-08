@@ -131,8 +131,9 @@ img {
   right: 0;
   z-index: 1000;
   padding: var(--space-md) 0;
-  background: transparent;
-  transition: background var(--transition), box-shadow var(--transition);
+  background: rgba(10, 14, 23, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 1px 0 var(--color-border);
 }
 
 .navbar.scrolled {
@@ -148,14 +149,13 @@ img {
 }
 
 .navbar__logo {
-  font-size: var(--fs-xl);
-  font-weight: 700;
-  color: var(--color-text-heading);
-  letter-spacing: -0.02em;
+  display: flex;
+  align-items: center;
 }
 
-.navbar__logo:hover {
-  color: var(--color-accent);
+.navbar__logo-img {
+  height: 36px;
+  width: auto;
 }
 
 .navbar__nav {
@@ -386,6 +386,12 @@ img {
   height: 200px;
   position: relative;
   overflow: hidden;
+}
+
+.product-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .product-card__image--chart1 {
@@ -864,6 +870,70 @@ img {
 }
 
 /* ==========================================
+   PRODUCT DETAIL MODAL
+   ========================================== */
+.modal--product {
+  max-width: 640px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal__media {
+  margin-bottom: var(--space-lg);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.modal__media img,
+.modal__media video,
+.modal__media iframe {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+.modal__media-placeholder {
+  background: var(--color-bg-secondary);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3xl) var(--space-xl);
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.modal__desc {
+  font-size: var(--fs-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: var(--space-xl);
+}
+
+.modal__buy {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+}
+
+.modal__buy-buttons {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+@media (max-width: 500px) {
+  .modal__buy {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+  .modal__buy-buttons {
+    flex-direction: column;
+  }
+}
+
+/* ==========================================
    FOOTER
    ========================================== */
 .footer {
@@ -889,6 +959,11 @@ img {
   font-size: var(--fs-xl);
   font-weight: 700;
   color: var(--color-text-heading);
+}
+
+.footer__logo-img {
+  height: 200px;
+  width: auto;
 }
 
 .footer__tagline {

@@ -92,7 +92,31 @@ cryptoModal.addEventListener('click', (e) => {
 });
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') cryptoModal.classList.remove('active');
+  if (e.key === 'Escape') {
+    cryptoModal.classList.remove('active');
+    document.querySelectorAll('.modal-overlay.active').forEach(m => m.classList.remove('active'));
+  }
+});
+
+// ---- Product Detail Modals ----
+document.querySelectorAll('[data-open-modal]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const modal = document.getElementById(btn.dataset.openModal);
+    if (modal) modal.classList.add('active');
+  });
+});
+
+document.querySelectorAll('[data-close-modal]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const modal = document.getElementById(btn.dataset.closeModal);
+    if (modal) modal.classList.remove('active');
+  });
+});
+
+document.querySelectorAll('#productModal1, #productModal2').forEach(overlay => {
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay) overlay.classList.remove('active');
+  });
 });
 
 copyWalletBtn.addEventListener('click', () => {
